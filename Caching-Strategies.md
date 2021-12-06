@@ -74,7 +74,7 @@ The followings are the characteristics of the pattern.
 
 ###  Code Walkthrough Video:
 
-
+[![Cache Aside](https://user-images.githubusercontent.com/52003038/135224031-7765c742-b5de-4f12-a3b8-b3919acbe06a.PNG)](https://user-images.githubusercontent.com/65208936/144798418-164947fa-b975-4996-89f7-b32d7ff52365.mp4)
 
 ## Write-Through Cache
 
@@ -129,6 +129,9 @@ When the Map entry is being updated method won't return until Redisson update it
 
 ### Write-Through Cache Code Walkthrough using Video:
 
+[![Cache Write Through](https://user-images.githubusercontent.com/52003038/135224031-7765c742-b5de-4f12-a3b8-b3919acbe06a.PNG)](https://user-images.githubusercontent.com/65208936/144798973-46adcc80-9513-449b-87ac-455d0a21366d.mp4)
+
+
 
 ## Read-Through Cache
 Read-through cache sits in-line with the database. When there is a cache miss, it loads missing data from database, populates the cache and returns it to the application. Read-through caches work best for read-heavy workloads when the same data is requested many times. 
@@ -167,4 +170,6 @@ If requested entry doesn't exist in the Redisson Map object when it will be load
 	}
 
 
-### Read-Through Cache Code Walkthrough using Video
+### Read-Through Cache Code Walkthrough using Video:
+
+[![Cache Aside](https://user-images.githubusercontent.com/52003038/135224031-7765c742-b5de-4f12-a3b8-b3919acbe06a.PNG)](https://user-images.githubusercontent.com/65208936/144799779-d9e0ca51-4caa-461f-a610-152dad7d8fd0.mp4)
